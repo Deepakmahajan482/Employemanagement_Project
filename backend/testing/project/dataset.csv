@@ -1,0 +1,11 @@
+Date,Region,Product_Category,Units_Sold,Price_Per_Unit,Total_Revenue
+2026-01-05,North,Laptops,12,1200,14400
+2026-01-12,South,Smartphones,45,800,36000
+2026-01-19,East,Tablets,30,400,12000
+2026-02-02,North,Smartphones,50,800,40000
+2026-02-14,West,Laptops,18,1200,21600
+2026-02-21,South,Tablets,25,400,10000
+2026-03-05,East,Laptops,10,1200,12000
+2026-03-10,West,Smartphones,60,800,48000
+2026-03-18,North,Tablets,40,400,16000
+2026-03-25,South,Laptops,15,1200,18000

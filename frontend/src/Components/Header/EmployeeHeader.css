@@ -1,0 +1,14 @@
+.headerRightSide{
+  display: flex;
+  flex-direction:row;
+  gap:20px;
+}
+
+.Heading{
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-left:10px;
+  padding-right:100px;
+}
